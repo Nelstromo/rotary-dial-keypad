@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 740" width="1000" height="740">
+<rect width="1000" height="740" fill="white"/>
+<text x="20" y="32" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#111" text-anchor="start">Rotary Dial Keypad — Circuit Schematic</text>
+<text x="20" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="start">Draft v1  ·  (n) = Pico physical pin number  ·  component values are placeholders</text>
+<rect x="380" y="90" width="230" height="620" rx="6" fill="#f6f8fb" stroke="#111" stroke-width="2.5"/>
+<text x="495.0" y="118" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">U1 · Raspberry Pi Pico W</text>
+<text x="495.0" y="138" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">RP2040 MCU + CYW43439 radio</text>
+<line x1="585" y1="90" x2="585" y2="64" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="585" y1="64" x2="573" y2="50" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="585" y1="64" x2="597" y2="50" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="585" y1="64" x2="585" y2="47" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="603" y="66" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">Bluetooth (on-board)</text>
+<rect x="20" y="150" width="232" height="197" rx="6" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="172" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">SW1 · Rotary dial</text>
+<circle cx="70" cy="250" r="34" fill="white" stroke="#111" stroke-width="2"/>
+<circle cx="70" cy="250" r="9" fill="white" stroke="#111" stroke-width="1.5"/>
+<circle cx="81.5" cy="230.1" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="71.2" cy="227.0" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="60.6" cy="229.0" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="52.1" cy="235.5" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="47.5" cy="245.2" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="47.8" cy="256.0" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="52.9" cy="265.4" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="61.8" cy="271.5" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="72.4" cy="272.9" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<circle cx="82.5" cy="269.3" r="4.5" fill="white" stroke="#111" stroke-width="1.3"/>
+<line x1="96" y1="268" x2="106" y2="276" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="170" cy="200" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<circle cx="225" cy="200" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="170" y1="200" x2="228" y2="207" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="225" y1="204" x2="225" y2="210" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="198" y="188" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="middle">Pulse (N.C.)</text>
+<line x1="170" y1="204" x2="170" y2="220" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="220" x2="170" y2="226" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="159" y1="226" x2="181" y2="226" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="163" y1="230" x2="177" y2="230" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="167" y1="234" x2="173" y2="234" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="170" cy="280" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<circle cx="225" cy="280" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="173" y1="278" x2="222" y2="265" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="172" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="middle">Off-normal (N.O.)</text>
+<line x1="170" y1="284" x2="170" y2="296" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="296" x2="170" y2="302" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="159" y1="302" x2="181" y2="302" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="163" y1="306" x2="177" y2="306" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="167" y1="310" x2="173" y2="310" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="104" y1="250" x2="200" y2="250" stroke="#111" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="200" y1="208" x2="200" y2="270" stroke="#111" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="20" y="357" width="232" height="106" rx="6" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="379" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">SW2 · Shift (illuminated)</text>
+<text x="30" y="407" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="start">3V3 (36)</text>
+<line x1="92" y1="402" x2="116" y2="402" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="120" cy="402" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<circle cx="170" cy="402" r="4" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="123" y1="400" x2="167" y2="387" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="174" y1="402" x2="229" y2="402" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="205" cy="402" r="3.5" fill="#111"/>
+<line x1="205" y1="402" x2="205" y2="414" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="196,414 214,414 205,430" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="196" y1="430" x2="214" y2="430" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="205" y1="430" x2="205" y2="440" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="205" y1="440" x2="205" y2="446" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="194" y1="446" x2="216" y2="446" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="198" y1="450" x2="212" y2="450" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="202" y1="454" x2="208" y2="454" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="189" y="427" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="end" font-style="italic">lamp = Shift indicator</text>
+<line x1="229" y1="200" x2="380" y2="200" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="318" y="193" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="middle">DIAL_PULSE</text>
+<text x="318" y="218" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">internal pull-up</text>
+<text x="388" y="205" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">GP2 (4)</text>
+<line x1="229" y1="280" x2="380" y2="280" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="318" y="273" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="middle">DIAL_OFFNORM</text>
+<text x="318" y="298" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">internal pull-up</text>
+<text x="388" y="285" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">GP3 (5)</text>
+<line x1="229" y1="402" x2="380" y2="402" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="318" y="395" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SHIFT</text>
+<text x="318" y="420" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">internal pull-down</text>
+<text x="388" y="407" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">GP4 (6)</text>
+<rect x="20" y="470" width="232" height="215" rx="6" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="492" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">Power (LiPo)</text>
+<line x1="40" y1="585" x2="80" y2="585" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="49" y1="595" x2="71" y2="595" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="40" y1="605" x2="80" y2="605" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="49" y1="615" x2="71" y2="615" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<text x="30" y="588" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">+</text>
+<line x1="60" y1="585" x2="60" y2="540" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="540" x2="108" y2="540" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="92" y="600" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">BT1 · LiPo 3.7 V</text>
+<text x="92" y="617" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">500–1200 mAh, JST-PH</text>
+<line x1="60" y1="615" x2="60" y2="640" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<rect x="108" y="512" width="126" height="58" rx="4" fill="white" stroke="#111" stroke-width="2"/>
+<text x="171" y="532" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">U2 · LiPo SHIM</text>
+<text x="171" y="548" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#444" text-anchor="middle">charger + protection</text>
+<text x="171" y="562" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#444" text-anchor="middle">power button</text>
+<line x1="234" y1="540" x2="380" y2="540" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="315" y="532" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="middle">VSYS 1.8–5.5 V</text>
+<text x="315" y="558" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic">charges via USB</text>
+<text x="388" y="545" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">VSYS (39)</text>
+<line x1="60" y1="640" x2="380" y2="640" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="310" cy="640" r="3.5" fill="#111"/>
+<line x1="310" y1="640" x2="310" y2="654" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="310" y1="654" x2="310" y2="660" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="299" y1="660" x2="321" y2="660" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="303" y1="664" x2="317" y2="664" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="307" y1="668" x2="313" y2="668" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="345" y="632" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a4f9c" text-anchor="middle">GND</text>
+<text x="388" y="645" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">GND (38)</text>
+<text x="705" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="middle">R1–R8 · 470 Ω</text>
+<text x="877.5" y="132" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">DS1 · Single-digit display</text>
+<text x="877.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">7-segment, common cathode</text>
+<rect x="800" y="160" width="155" height="235" rx="4" fill="white" stroke="#111" stroke-width="2"/>
+<text x="602" y="180" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP6 (9)</text>
+<line x1="610" y1="175" x2="680" y2="175" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="170" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_A</text>
+<rect x="680" y="168" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="175" x2="800" y2="175" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="180" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">a</text>
+<text x="602" y="208" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP7 (10)</text>
+<line x1="610" y1="203" x2="680" y2="203" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="198" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_B</text>
+<rect x="680" y="196" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="203" x2="800" y2="203" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="208" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">b</text>
+<text x="602" y="236" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP8 (11)</text>
+<line x1="610" y1="231" x2="680" y2="231" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_C</text>
+<rect x="680" y="224" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="231" x2="800" y2="231" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="236" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">c</text>
+<text x="602" y="264" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP9 (12)</text>
+<line x1="610" y1="259" x2="680" y2="259" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="254" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_D</text>
+<rect x="680" y="252" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="259" x2="800" y2="259" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="264" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">d</text>
+<text x="602" y="292" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP10 (14)</text>
+<line x1="610" y1="287" x2="680" y2="287" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="282" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_E</text>
+<rect x="680" y="280" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="287" x2="800" y2="287" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="292" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">e</text>
+<text x="602" y="320" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP11 (15)</text>
+<line x1="610" y1="315" x2="680" y2="315" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_F</text>
+<rect x="680" y="308" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="315" x2="800" y2="315" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="320" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">f</text>
+<text x="602" y="348" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP12 (16)</text>
+<line x1="610" y1="343" x2="680" y2="343" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="338" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_G</text>
+<rect x="680" y="336" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="343" x2="800" y2="343" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="348" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">g</text>
+<text x="602" y="376" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP13 (17)</text>
+<line x1="610" y1="371" x2="680" y2="371" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="366" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">SEG_DP</text>
+<rect x="680" y="364" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="371" x2="800" y2="371" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="808" y="376" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="start">DP</text>
+<line x1="867" y1="212" x2="907" y2="212" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="912" y1="217" x2="912" y2="267" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="912" y1="277" x2="912" y2="327" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="867" y1="332" x2="907" y2="332" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="862" y1="277" x2="862" y2="327" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="862" y1="217" x2="862" y2="267" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<line x1="867" y1="272" x2="907" y2="272" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/>
+<circle cx="926" cy="332" r="4.5" fill="#d32f2f"/>
+<line x1="877" y1="395" x2="877" y2="405" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="877" y1="405" x2="877" y2="411" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="866" y1="411" x2="888" y2="411" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="870" y1="415" x2="884" y2="415" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="874" y1="419" x2="880" y2="419" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="705" y="440" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="middle">R9–R17 · 470 Ω</text>
+<text x="835" y="440" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">LED1–LED9 · red</text>
+<text x="602" y="475" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP14 (19)</text>
+<line x1="610" y1="470" x2="680" y2="470" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="465" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_1</text>
+<rect x="680" y="463" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="470" x2="800" y2="470" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,460 800,480 820,470" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="460" x2="820" y2="480" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="459" x2="815" y2="451" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,451 810,452 814,456" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="459" x2="823" y2="451" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,451 818,452 822,456" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="470" x2="935" y2="470" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="602" y="502" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP15 (20)</text>
+<line x1="610" y1="497" x2="680" y2="497" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="492" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_2</text>
+<rect x="680" y="490" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="497" x2="800" y2="497" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,487 800,507 820,497" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="487" x2="820" y2="507" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="486" x2="815" y2="478" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,478 810,479 814,483" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="486" x2="823" y2="478" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,478 818,479 822,483" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="497" x2="935" y2="497" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="497" r="3.5" fill="#111"/>
+<text x="602" y="529" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP16 (21)</text>
+<line x1="610" y1="524" x2="680" y2="524" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_3</text>
+<rect x="680" y="517" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="524" x2="800" y2="524" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,514 800,534 820,524" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="514" x2="820" y2="534" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="513" x2="815" y2="505" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,505 810,506 814,510" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="513" x2="823" y2="505" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,505 818,506 822,510" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="524" x2="935" y2="524" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="524" r="3.5" fill="#111"/>
+<text x="602" y="556" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP17 (22)</text>
+<line x1="610" y1="551" x2="680" y2="551" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="546" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_4</text>
+<rect x="680" y="544" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="551" x2="800" y2="551" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,541 800,561 820,551" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="541" x2="820" y2="561" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="540" x2="815" y2="532" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,532 810,533 814,537" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="540" x2="823" y2="532" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,532 818,533 822,537" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="551" x2="935" y2="551" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="551" r="3.5" fill="#111"/>
+<text x="602" y="583" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP18 (24)</text>
+<line x1="610" y1="578" x2="680" y2="578" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="573" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_5</text>
+<rect x="680" y="571" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="578" x2="800" y2="578" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,568 800,588 820,578" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="568" x2="820" y2="588" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="567" x2="815" y2="559" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,559 810,560 814,564" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="567" x2="823" y2="559" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,559 818,560 822,564" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="578" x2="935" y2="578" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="578" r="3.5" fill="#111"/>
+<text x="602" y="610" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP19 (25)</text>
+<line x1="610" y1="605" x2="680" y2="605" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="600" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_6</text>
+<rect x="680" y="598" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="605" x2="800" y2="605" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,595 800,615 820,605" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="595" x2="820" y2="615" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="594" x2="815" y2="586" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,586 810,587 814,591" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="594" x2="823" y2="586" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,586 818,587 822,591" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="605" x2="935" y2="605" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="605" r="3.5" fill="#111"/>
+<text x="602" y="637" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP20 (26)</text>
+<line x1="610" y1="632" x2="680" y2="632" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="627" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_7</text>
+<rect x="680" y="625" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="632" x2="800" y2="632" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,622 800,642 820,632" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="622" x2="820" y2="642" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="621" x2="815" y2="613" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,613 810,614 814,618" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="621" x2="823" y2="613" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,613 818,614 822,618" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="632" x2="935" y2="632" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="632" r="3.5" fill="#111"/>
+<text x="602" y="664" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP21 (27)</text>
+<line x1="610" y1="659" x2="680" y2="659" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="654" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_8</text>
+<rect x="680" y="652" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="659" x2="800" y2="659" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,649 800,669 820,659" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="649" x2="820" y2="669" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="648" x2="815" y2="640" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,640 810,641 814,645" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="648" x2="823" y2="640" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,640 818,641 822,645" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="659" x2="935" y2="659" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="659" r="3.5" fill="#111"/>
+<text x="602" y="691" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#111" text-anchor="end">GP22 (29)</text>
+<line x1="610" y1="686" x2="680" y2="686" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="645" y="681" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a4f9c" text-anchor="middle">LED_9</text>
+<rect x="680" y="679" width="50" height="14" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="730" y1="686" x2="800" y2="686" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800,676 800,696 820,686" fill="#d32f2f" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="676" x2="820" y2="696" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="808" y1="675" x2="815" y2="667" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="815,667 810,668 814,672" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="816" y1="675" x2="823" y2="667" stroke="#111" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="823,667 818,668 822,672" fill="#111" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="686" x2="935" y2="686" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<circle cx="935" cy="686" r="3.5" fill="#111"/>
+<line x1="935" y1="470" x2="935" y2="698" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="935" y1="698" x2="935" y2="704" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="924" y1="704" x2="946" y2="704" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="928" y1="708" x2="942" y2="708" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<line x1="932" y1="712" x2="938" y2="712" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+</svg>
