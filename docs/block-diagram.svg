@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 65 1000 530" width="1000" height="530">
+<rect y="65" width="1000" height="530" fill="white"/>
+<rect x="20" y="75" width="808" height="515" rx="12" fill="none" stroke="#888" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="34" y="578" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#666" text-anchor="start">KEYPAD ENCLOSURE</text>
+<rect x="30" y="142" width="170" height="80" rx="8" fill="#e7effa" stroke="#111" stroke-width="2"/>
+<text x="115.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Rotary dial</text>
+<text x="115.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">pulse switch</text>
+<text x="115.0" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">N pulses = digit N</text>
+<rect x="30" y="260" width="170" height="80" rx="8" fill="#e7effa" stroke="#111" stroke-width="2"/>
+<text x="115.0" y="286.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Shift switch</text>
+<text x="115.0" y="305.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">with indicator light</text>
+<text x="115.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">0–9  /  + − × ÷ . Enter</text>
+<rect x="260" y="100" width="350" height="285" rx="10" fill="#f3f4f6" stroke="#111" stroke-width="2.5"/>
+<text x="435" y="124" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Raspberry Pi Pico W</text>
+<text x="435" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle" font-style="italic">microcontroller  ·  firmware functions shown inside</text>
+<rect x="278" y="150" width="162" height="65" rx="8" fill="white" stroke="#111" stroke-width="2"/>
+<text x="359.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Pulse counter</text>
+<text x="359.0" y="197.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">+ gap timer</text>
+<rect x="278" y="255" width="162" height="90" rx="8" fill="white" stroke="#111" stroke-width="2"/>
+<text x="359.0" y="286.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Digit decoder</text>
+<text x="359.0" y="305.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">pulse count → 0–9,</text>
+<text x="359.0" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">operator if Shift on</text>
+<rect x="480" y="150" width="114" height="80" rx="8" fill="white" stroke="#111" stroke-width="2"/>
+<text x="537.0" y="185.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Display</text>
+<text x="537.0" y="204.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">&amp; LED driver</text>
+<rect x="480" y="295" width="114" height="75" rx="8" fill="white" stroke="#111" stroke-width="2"/>
+<text x="537.0" y="318.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Bluetooth</text>
+<text x="537.0" y="337.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">keyboard</text>
+<text x="537.0" y="356.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">(HID)</text>
+<rect x="662" y="106" width="150" height="70" rx="8" fill="#fdecea" stroke="#111" stroke-width="2"/>
+<text x="737.0" y="127.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">7-segment display</text>
+<text x="737.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">single digit + DP</text>
+<text x="737.0" y="165.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">shows last entry</text>
+<rect x="662" y="190" width="150" height="70" rx="8" fill="#fdecea" stroke="#111" stroke-width="2"/>
+<text x="737.0" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Indicator LEDs</text>
+<text x="737.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">9 × red</text>
+<text x="737.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">mirror the digit</text>
+<rect x="662" y="274" width="150" height="56" rx="8" fill="#fdecea" stroke="#111" stroke-width="2"/>
+<text x="737.0" y="297.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Shift indicator</text>
+<text x="737.0" y="316.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">light built into switch</text>
+<rect x="858" y="310" width="135" height="80" rx="8" fill="#eeeeee" stroke="#111" stroke-width="2"/>
+<text x="925.5" y="336.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Host device</text>
+<text x="925.5" y="355.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">PC, tablet, phone</text>
+<text x="925.5" y="374.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">sees a keypad</text>
+<rect x="30" y="450" width="190" height="80" rx="8" fill="#fff3e2" stroke="#111" stroke-width="2"/>
+<text x="125.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">LiPo battery</text>
+<text x="125.0" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">3.7 V rechargeable</text>
+<text x="125.0" y="514.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">charged over micro-USB</text>
+<rect x="275" y="460" width="180" height="60" rx="8" fill="#fff3e2" stroke="#111" stroke-width="2"/>
+<text x="365.0" y="485.5" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">LiPo SHIM</text>
+<text x="365.0" y="504.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="middle">charger + power button</text>
+<polyline points="200,182 278,182" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="278,182 268.0,187.5 268.0,176.5" fill="#111"/>
+<text x="230" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle">pulses</text>
+<polyline points="200,300 278,300" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="278,300 268.0,305.5 268.0,294.5" fill="#111"/>
+<text x="230" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle">state</text>
+<polyline points="359,215 359,255" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="359,255 353.5,245.0 364.5,245.0" fill="#111"/>
+<text x="366" y="240" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="start">count</text>
+<polyline points="440,275 458,275 458,190 480,190" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="480,190 470.0,195.5 470.0,184.5" fill="#111"/>
+<polyline points="440,332 480,332" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="480,332 470.0,337.5 470.0,326.5" fill="#111"/>
+<polyline points="594,168 646,168 646,141 662,141" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="662,141 652.0,146.5 652.0,135.5" fill="#111"/>
+<polyline points="594,192 634,192 634,225 662,225" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="662,225 652.0,230.5 652.0,219.5" fill="#111"/>
+<polyline points="594,350 858,350" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polygon points="858,350 848.0,355.5 848.0,344.5" fill="#111"/>
+<text x="730" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle">Bluetooth keypresses</text>
+<polyline points="220,490 275,490" fill="none" stroke="#d9730d" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="275,490 265.0,495.5 265.0,484.5" fill="#d9730d"/>
+<polyline points="365,460 365,385" fill="none" stroke="#d9730d" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="365,385 370.5,395.0 359.5,395.0" fill="#d9730d"/>
+<text x="373" y="428" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#d9730d" text-anchor="start">powers Pico, display, LEDs</text>
+<text x="560" y="470" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">Legend</text>
+<polyline points="560,488 600,488" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="600,488 590.0,493.5 590.0,482.5" fill="#111"/>
+<text x="612" y="493" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">signal / data</text>
+<polyline points="560,512 600,512" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="600,512 590.0,517.5 590.0,506.5" fill="#111"/>
+<text x="612" y="517" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">wireless</text>
+<polyline points="560,536 600,536" fill="none" stroke="#d9730d" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="600,536 590.0,541.5 590.0,530.5" fill="#d9730d"/>
+<text x="612" y="541" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">power</text>
+</svg>
