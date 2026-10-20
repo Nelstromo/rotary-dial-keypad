@@ -4,7 +4,7 @@ A Bluetooth number pad driven by a vintage rotary telephone dial. Dial a digit a
 
 Computer Architecture group project.
 
-**Team:** Nelson, Noah, Aurora
+**Team:** Nelson, Noah, Aurora, Serge
 
 > **Status:** Parts are ordered and assembly is in progress. There's no code yet. See [Issues](../../issues) and [Milestones](../../milestones) for what's planned and when it's due.
 
